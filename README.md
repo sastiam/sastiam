@@ -1,9 +1,6 @@
 <h1 align="center">Hi, I'm Sebastian <img src="icons/wave.gif" width="30" alt="waving hand"></h1>
 
-<p align="center">
-  Software engineer based in Peru. I care about AWS infrastructure, cost control<br>
-  and AI agents that do verifiable work.
-</p>
+
 
 ## What I work on
 
